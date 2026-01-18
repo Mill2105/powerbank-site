@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PowerBank 50W — Быстрый заказ</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #0f1115;
+      color: #ffffff;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+    header h1 {
+      font-size: 28px;
+      margin: 0;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .hero img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    }
+    .price {
+      font-size: 32px;
+      font-weight: bold;
+      margin: 16px 0;
+    }
+    .old-price {
+      text-decoration: line-through;
+      color: #888;
+      font-size: 18px;
+      margin-left: 12px;
+    }
+    .features {
+      margin: 24px 0;
+    }
+    .features li {
+      margin-bottom: 10px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 16px 28px;
+      background: #ff6a00;
+      color: #fff;
+      border-radius: 12px;
+      font-size: 18px;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .btn:hover {
+      background: #ff8126;
+    }
+    .order {
+      margin-top: 60px;
+      padding: 32px;
+      background: #161a22;
+      border-radius: 20px;
+    }
+    .order h2 {
+      margin-top: 0;
+    }
+    form {
+      display: grid;
+      gap: 16px;
+      max-width: 400px;
+    }
+    input, button {
+      padding: 14px;
+      border-radius: 10px;
+      border: none;
+      font-size: 16px;
+    }
+    input {
+      background: #0f1115;
+      color: #fff;
+      border: 1px solid #2a2f3a;
+    }
+    button {
+      background: #00c853;
+      color: #fff;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      color: #777;
+      font-size: 14px;
+    }
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>PowerBank 50W</h1>
+      <a href="#order" class="btn">Заказать</a>
+    </header>
+
+    <section class="hero">
+      <img src="https://i.imgur.com/8Y0ZQ7S.png" alt="PowerBank 50W" />
+      <div>
+        <h2>Мощный портативный повербанк 20000 mAh</h2>
+        <p class="price">999 грн <span class="old-price">1399 грн</span></p>
+        <ul class="features">
+          <li>⚡ Быстрая зарядка до 50W</li>
+          <li>🔋 Ёмкость 20 000 mAh</li>
+          <li>🔌 Встроенный кабель</li>
+          <li>📱 Подходит для iPhone, Android, ноутбуков</li>
+          <li>🛡 Защита от перегрева и короткого замыкания</li>
+        </ul>
+        <a href="#order" class="btn">Купить сейчас</a>
+      </div>
+    </section>
+
+    <section class="order" id="order">
+      <h2>Оформление заказа</h2>
+      <form onsubmit="event.preventDefault(); alert('Заявка отправлена! Мы свяжемся с вами.');">
+        <input type="text" placeholder="Ваше имя" required />
+        <input type="tel" placeholder="Телефон" required />
+        <input type="text" placeholder="Город" required />
+        <button type="submit">Подтвердить заказ</button>
+      </form>
+    </section>
+
+    <footer>
+      © 2026 PowerBank Store. Все права защищены.
+    </footer>
+  </div>
+</body>
+</html>
